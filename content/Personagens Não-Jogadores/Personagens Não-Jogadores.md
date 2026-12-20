@@ -1,0 +1,1 @@
+**Personagens Não-Jogadores**, ou mais comummente referidos como NPCs (sigla do termo em inglês _Non-Player Character_), são os personagens não controlados pelos jogadores, ou seja, controlados pelo Mestre. Aqui mais especificamente se trata de personagens humanos, talvez um ou outro animal, monstros só seriam citados em seus casos mesmo.
